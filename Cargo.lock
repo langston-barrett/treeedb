@@ -587,7 +587,7 @@ dependencies = [
 [[package]]
 name = "tree-sitter-crystal"
 version = "0.0.1"
-source = "git+https://github.com/crystal-lang-tools/tree-sitter-crystal#50ca9e6fcfb16a2cbcad59203cfd8ad650e25c49"
+source = "git+https://github.com/crystal-lang-tools/tree-sitter-crystal#ba72bf8fcab6ab4e7fdc4e169eee50a8ce549dfe"
 dependencies = [
  "cc",
  "tree-sitter-language",
